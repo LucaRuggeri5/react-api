@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.actress {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.actress-card {
+  width: 25%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.actress-card .actress-image img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.actress-card .actress-info {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.actress-card .actress-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
